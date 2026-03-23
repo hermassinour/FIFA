@@ -1,0 +1,16 @@
+<svg width="400" height="280" viewBox="0 0 400 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="280" fill="#120C22"/>
+  <rect x="18" y="18" width="364" height="244" rx="24" fill="url(#paint0_linear)"/>
+  <circle cx="200" cy="116" r="58" fill="#F1C6A1"/>
+  <path d="M147 98C154 67 178 42 200 42C222 42 246 67 253 98V114H147V98Z" fill="#1F2937"/>
+  <path d="M132 240C138 186 166 160 200 160C234 160 262 186 268 240H132Z" fill="#FEF2F2"/>
+  <path d="M163 178C174 169 188 164 200 164C212 164 226 169 237 178L229 205H171L163 178Z" fill="#DC2626"/>
+  <text x="28" y="42" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700">Lamine Yamal</text>
+  <text x="28" y="66" fill="#FBCFE8" font-family="Arial, sans-serif" font-size="14">FC Barcelona • #19</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="46" y1="34" x2="356" y2="246" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#EF4444"/>
+    </linearGradient>
+  </defs>
+</svg>

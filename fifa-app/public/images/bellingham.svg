@@ -1,0 +1,16 @@
+<svg width="400" height="280" viewBox="0 0 400 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="280" fill="#101828"/>
+  <rect x="18" y="18" width="364" height="244" rx="24" fill="url(#paint0_linear)"/>
+  <circle cx="200" cy="116" r="58" fill="#E8BB94"/>
+  <path d="M149 99C156 67 178 43 200 43C222 43 244 67 251 99V115H149V99Z" fill="#2B2118"/>
+  <path d="M130 240C137 186 164 161 200 161C236 161 263 186 270 240H130Z" fill="#F8FAFC"/>
+  <path d="M167 178C177 170 189 166 200 166C211 166 223 170 233 178L223 205H177L167 178Z" fill="#4338CA"/>
+  <text x="28" y="42" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700">Jude Bellingham</text>
+  <text x="28" y="66" fill="#E9D5FF" font-family="Arial, sans-serif" font-size="14">Real Madrid • #5</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="46" y1="34" x2="356" y2="246" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+</svg>
